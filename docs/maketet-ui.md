@@ -6,26 +6,30 @@
 
 Janë 11 ekrane, secili në shqip, anglisht dhe italisht. Janë dizajn, jo aplikacion: formularët nuk dërgojnë asgjë.
 
+**[Shiko fotot e të gjitha ekraneve](ekranet.md)** në tri gjuhët
+
+![Kryefaqja e BushiFarm](images/sq/kryefaqja.png)
+
 ## Faqja publike
 
 | Ekrani | Çfarë tregon |
 | --- | --- |
-| Kryefaqja | Ideja, kërkimi i matrikullit, rritja deri në ditën e dasmës, kamera, vica gati për rezervim |
-| Vicat | Lista me filtra: i gjallë ose mish, raca, pesha minimale, vetëm të lirë |
-| Pasaporta e vicit | Të dhënat, pesha e parashikuar sipas datës, kurba e rritjes, historia shëndetësore |
-| Kamera live | Kullota, stalla dhe zona e ushqimit, me matrikuj që hapin pasaportën |
-| Për sallat | Planifikuesi: data, të ftuarit dhe menyja japin vicat e sugjeruar dhe kërkesën për ofertë |
-| Rreth nesh | Ferma, një ditë pune, premtimet, njerëzit |
-| Kontakt | Kontaktet, vizitat, formulari, pyetjet e shpeshta |
+| [Kryefaqja](images/sq/kryefaqja.png) | Ideja, kërkimi i matrikullit, rritja deri në ditën e dasmës, kamera, vica gati për rezervim |
+| [Vicat](images/sq/vicat.png) | Lista me filtra: i gjallë ose mish, raca, pesha minimale, vetëm të lirë |
+| [Pasaporta e vicit](images/sq/pasaporta.png) | Të dhënat, pesha e parashikuar sipas datës, kurba e rritjes, historia shëndetësore |
+| [Kamera live](images/sq/kamera-live.png) | Kullota, stalla dhe zona e ushqimit, me matrikuj që hapin pasaportën |
+| [Për sallat](images/sq/per-sallat.png) | Planifikuesi: data, të ftuarit dhe menyja japin vicat e sugjeruar dhe kërkesën për ofertë |
+| [Rreth nesh](images/sq/rreth-nesh.png) | Ferma, një ditë pune, premtimet, njerëzit |
+| [Kontakt](images/sq/kontakt.png) | Kontaktet, vizitat, formulari, pyetjet e shpeshta |
 
 ## Paneli i administrimit
 
 | Ekrani | Çfarë tregon |
 | --- | --- |
-| Përmbledhje | Gjendja e tufës, punët e ditës, eventet që vijnë |
-| Vicat | Lista dhe kartela: pesha e re, gjendja, ditët e pritjes, shfaqja publike |
-| Kërkesat | Kërkesat nga sallat, nga e reja te dorëzimi |
-| Kamerat dhe faqja | Kamerat publike, orari, fikja e menjëhershme, teksti i kryefaqes në tri gjuhë |
+| [Përmbledhje](images/sq/admin-permbledhje.png) | Gjendja e tufës, punët e ditës, eventet që vijnë |
+| [Vicat](images/sq/admin-vicat.png) | Lista dhe kartela: pesha e re, gjendja, ditët e pritjes, shfaqja publike |
+| [Kërkesat](images/sq/admin-kerkesat.png) | Kërkesat nga sallat, nga e reja te dorëzimi |
+| [Kamerat dhe faqja](images/sq/admin-kamerat.png) | Kamerat publike, orari, fikja e menjëhershme, teksti i kryefaqes në tri gjuhë |
 
 ## Pamja
 
@@ -48,3 +52,7 @@ Vicat, peshat, sallat, eventet, datat dhe oraret në makete janë të sajuara. E
 | Mbajtja e vicave pas kërkesës | 48 orë |
 
 **Shembull:** për 600 të ftuar me viçin si pjatë kryesore, 600 × 0,30 × 1,10 = 198 kg mish, pra rreth 495 kg peshë e gjallë.
+
+## Kodi burim
+
+Skedarët që i krijojnë maketet janë te [ui-mockups-source](ui-mockups-source/README.md).

@@ -1,0 +1,20 @@
+import {C,H1,h2,wrap,btnD,inp,lab,grid,pill,DATA,header,footer,calfCard,page} from './lib.mjs';
+const body=`${header('Vicat')}
+<section style="background:${C.sky};padding:clamp(32px,4vw,56px) clamp(16px,5vw,72px)"><div style="${wrap};display:flex;flex-direction:column;gap:24px"><div><h1 style="${H1};font-size:clamp(36px,4.4vw,58px)">[[30 vica në fermë, secili me emrin e vet: matrikulli|30 calves on the farm, each known by its tag|30 vitelli in fattoria, ognuno con la sua marca]]</h1></div>
+<div style="background:#fff;border-radius:20px;padding:20px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:end">
+<div style="display:flex;flex-direction:column;gap:6px;min-width:0"><span style="font-weight:600;font-size:15px">[[Si e doni|How you want it|Come lo volete]]</span><div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{sales}}" as="f" hint-placeholder-count="3"><button type="button" onClick="{{f.pick}}" aria-pressed="{{f.on}}" style="${pill} {{f.bd}};background:{{f.bg}};color:{{f.fg}}">{{f.label}}</button></sc-for></div></div>
+<label for="br" style="${lab};flex:1 1 170px">[[Raca|Breed|Razza]]<select id="br" value="{{breed}}" onChange="{{setBreed}}" style="${inp}"><option value="-1">[[Të gjitha racat|All breeds|Tutte le razze]]</option><sc-for list="{{breeds}}" as="b" hint-placeholder-count="5"><option value="{{b.id}}">{{b.name}}</option></sc-for></select></label>
+<label for="mw" style="${lab};flex:1 1 220px"><span>[[Pesha minimale sot|Minimum weight today|Peso minimo oggi]]: {{min}} kg</span><input id="mw" type="range" min="60" max="340" step="10" value="{{min}}" onInput="{{setMin}}" onChange="{{setMin}}" style="height:48px;accent-color:${C.deep};width:100%;margin:0"></label>
+<label for="fr" style="display:flex;align-items:center;gap:10px;min-height:48px;font-weight:600;font-size:15px;cursor:pointer"><input id="fr" type="checkbox" checked="{{free}}" onChange="{{setFree}}" style="width:22px;height:22px;accent-color:${C.deep};margin:0">[[Vetëm të lirë|Available only|Solo disponibili]]</label></div></div></section>
+<section style="padding:36px clamp(16px,5vw,72px) 80px"><div style="${wrap};display:flex;flex-direction:column;gap:20px"><p style="margin:0;font-weight:600" aria-live="polite">{{count}} [[vica, nga më i rëndi|calves, heaviest first|vitelli, dal più pesante]]</p>
+<div style="${grid(250)}"><sc-for list="{{list}}" as="c" hint-placeholder-count="8">${calfCard()}</sc-for></div>
+<sc-if value="{{none}}" hint-placeholder-val="{{false}}"><div style="background:${C.soft};border-radius:20px;padding:40px;display:flex;flex-direction:column;gap:16px;align-items:flex-start"><p style="margin:0;font-size:20px;font-weight:600">[[Asnjë vic nuk i plotëson këto filtra.|No calf matches these filters.|Nessun vitello corrisponde ai filtri.]]</p><button type="button" onClick="{{reset}}" style="${btnD}">[[Pastro filtrat|Clear filters|Azzera i filtri]]</button></div></sc-if></div></section>
+${footer('Vicat')}`;
+const script=`${DATA}class Component extends DCLogic {
+state={sale:-1,breed:-1,min:180,free:false};
+renderVals(){const s=this.state;const list=HERD.filter((c)=>(s.sale<0||c.s===s.sale||c.s===2)&&(s.breed<0||c.b===s.breed)&&c.w>=s.min&&(!s.free||(!c.res&&c.st!==2))).sort((a,b)=>b.w-a.w).map((c)=>({...c,open:()=>store.set("bf-tag",c.tag)}));
+return {list,count:list.length,none:!list.length,breed:String(s.breed),min:s.min,free:s.free,breeds:BREED.map((name,id)=>({id:String(id),name})),
+sales:[[-1,"[[Të gjithë|All|Tutti]]"],[0,"[[I gjallë|Live|Vivo]]"],[1,"[[Mish|Meat|Carne]]"]].map(([v,label])=>({label,on:s.sale===v,bg:s.sale===v?"#12402f":"#fff",fg:s.sale===v?"#fff":"#16211b",bd:s.sale===v?"#12402f":"#7d8b83",pick:()=>this.setState({sale:v})})),
+setBreed:(e)=>this.setState({breed:+e.target.value}),setMin:(e)=>this.setState({min:+e.target.value}),setFree:(e)=>this.setState({free:e.target.checked}),reset:()=>this.setState({sale:-1,breed:-1,min:60,free:false})};}
+}`;
+export default page('[[Vicat|Calves|Vitelli]]',body,script,2600);
