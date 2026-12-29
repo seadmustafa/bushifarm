@@ -1,31 +1,92 @@
-# BushiFarm
+<p align="center">
+  <img src="docs/images/grafika/baneri.png" alt="BushiFarm: vica të zgjedhur për festën tuaj">
+</p>
 
-Platformë për një fermë që rrit vica në Shqipëri dhe i shet, të gjallë ose si mish, te sallat e dasmave, restorantet dhe organizatorët e eventeve. Salla rezervon vicat sipas datës së eventit dhe i ndjek me numër matrikulli e kamerë live deri në dorëzim.
+<p align="center">
+  <b>Salla rezervon vica realë për një datë reale dhe i ndjek me matrikull e kamerë live, deri në dorëzim.</b>
+</p>
 
-**Gjendja:** projekti është në fazën e planifikimit dhe të dizajnit. Ky repo ka dokumentacionin dhe maketet, ende jo kodin e aplikacionit.
+<p align="center">
+  <a href="docs/README.md">Dokumentacioni</a> ·
+  <a href="docs/dizajni/ekranet.md">Ekranet</a> ·
+  <a href="docs/arkitektura/pamja-e-pergjithshme.md">Arkitektura</a> ·
+  <a href="docs/produkti/etapat.md">Etapat</a> ·
+  <a href="docs/produkti/pyetje-te-hapura.md">Pyetje të hapura</a>
+</p>
 
-## Pamja
+---
 
-| Kryefaqja | Pasaporta e vicit | Planifikuesi për sallat |
-| --- | --- | --- |
-| <a href="docs/images/sq/kryefaqja.png"><img src="docs/images/sq/kryefaqja.png" width="260" alt="Kryefaqja"></a> | <a href="docs/images/sq/pasaporta.png"><img src="docs/images/sq/pasaporta.png" width="260" alt="Pasaporta e vicit"></a> | <a href="docs/images/sq/per-sallat.png"><img src="docs/images/sq/per-sallat.png" width="260" alt="Planifikuesi për sallat"></a> |
+## Çfarë është BushiFarm
 
-Të gjitha ekranet, në shqip, anglisht dhe italisht, janë te [Fotot e ekraneve](docs/ekranet.md).
+Platformë për një fermë që rrit vica në Shqipëri dhe i shet, të gjallë ose si mish, kryesisht te sallat e dasmave dhe bizneset e eventeve. Faqja është në shqip, anglisht dhe italisht.
 
-## Dokumentacioni
+> [!NOTE]
+> **Gjendja:** planifikim dhe dizajn. Repo-ja ka dokumentacionin dhe maketet, ende jo kodin e aplikacionit. Të dhënat në foto janë shembuj.
 
-| Dokumenti | Përmbajtja |
+## Shikoje në punë
+
+![Turne: kryefaqja, pasaporta, planifikuesi, kamera dhe paneli](docs/images/grafika/turne.gif)
+
+## Si funksionon
+
+![Planifikon, verifikon, rezervon, ndjek](docs/images/grafika/rrugetimi.png)
+
+## Çfarë e bën ndryshe
+
+| | |
 | --- | --- |
-| [Vizioni dhe funksionet](docs/funksionet.md) | Ideja, faqet publike, portali i sallave |
-| [Paneli i administrimit](docs/admin.md) | Modulet, rolet, rrjedha e kërkesave |
-| [Etapat e punës](docs/etapat.md) | M1 deri M4 |
-| [Maketet UI](docs/maketet-ui.md) | 11 ekranet, pamja, supozimet |
-| [Fotot e ekraneve](docs/ekranet.md) | 33 foto: 11 ekrane në tri gjuhë |
-| [Kodi burim i maketeve](docs/ui-mockups-source/README.md) | Skedarët që i krijojnë maketet |
-| [Pyetje të hapura](docs/pyetje-te-hapura.md) | Vendimet dhe materialet që mungojnë |
+| 📅 **Planifikuesi i eventit** | Data, të ftuarit dhe menyja kthehen në vica konkretë |
+| 🏷️ **Pasaporta e vicit** | Çdo matrikull hap peshën, moshën dhe shëndetin |
+| 📈 **Parashikimi i rritjes** | Sa do të peshojë vici ditën e dasmës |
+| 🎥 **Kamera live** | Ferma shihet tani, me matrikujt në pamje |
+| 🛡️ **Bllokimi pas mjekimit** | Vici në periudhë pritjeje nuk mund të shitet |
 
-Funksionet dhe etapat janë propozime ende të pakonfirmuara. Shifrat në makete janë shembuj.
+## Ekranet
 
-## Gjuhët e faqes
+<table>
+  <tr>
+    <td width="33%"><a href="docs/dizajni/ekranet.md#pasaporta-e-vicit"><img src="docs/images/gjendjet/pasaporta-e-bllokuar.png" alt="Pasaporta e vicit"></a><br><b>Pasaporta e vicit</b></td>
+    <td width="33%"><a href="docs/dizajni/ekranet.md#për-sallat"><img src="docs/images/gjendjet/planifikuesi-formulari.png" alt="Planifikuesi"></a><br><b>Planifikuesi për sallat</b></td>
+    <td width="33%"><a href="docs/dizajni/ekranet.md#kamera-live"><img src="docs/images/gjendjet/kamera-stalla.png" alt="Kamera live"></a><br><b>Kamera live</b></td>
+  </tr>
+  <tr>
+    <td><a href="docs/dizajni/ekranet.md#përmbledhje"><img src="docs/images/sq/admin-permbledhje.png" alt="Përmbledhja"></a><br><b>Tufa me një shikim</b></td>
+    <td><a href="docs/dizajni/ekranet.md#kërkesat"><img src="docs/images/gjendjet/admin-kerkesa-levizur.png" alt="Kërkesat"></a><br><b>Kërkesat nga sallat</b></td>
+    <td><a href="docs/dizajni/ekranet.md#kamerat-dhe-faqja"><img src="docs/images/sq/admin-kamerat.png" alt="Kamerat"></a><br><b>Kontrolli i kamerave</b></td>
+  </tr>
+</table>
 
-Shqip (kryesorja), anglisht dhe italisht.
+![Pesë ekrane në telefon](docs/images/grafika/telefonat.png)
+
+[Udhëzuesi i ekraneve](docs/dizajni/ekranet.md) · [Galeria në tri gjuhë](docs/dizajni/galeria.md) · [Sistemi i dizajnit](docs/dizajni/sistemi-i-dizajnit.md)
+
+## Arkitektura e rekomanduar
+
+```mermaid
+flowchart LR
+  subgraph F["Ferma"]
+    C["Kamerat"] --> G["Porta e videos"]
+  end
+  G ==> D["Shpërndarja e videos"] ==> U
+  U["Vizitorët, sallat, ekipi"] <--> A["Aplikacioni web<br/>Next.js"]
+  A <--> B[("PostgreSQL")]
+  A <--> S[("Foto dhe dokumente")]
+  classDef main fill:#12402f,color:#ffffff,stroke:#12402f
+  class A main
+```
+
+Një aplikacion i vetëm me module, një bazë të dhënash dhe një rrugë e veçantë për videon. Arsyet dhe alternativat janë te [Teknologjia](docs/arkitektura/teknologjia.md).
+
+## Etapat
+
+![M1 deri M4](docs/images/grafika/etapat.png)
+
+## Ku të vazhdosh
+
+| Nëse je... | Fillo me |
+| --- | --- |
+| **Pronar ose vendimmarrës** | [Vizioni](docs/produkti/vizioni.md) dhe [pyetjet që presin vendim](docs/produkti/pyetje-te-hapura.md) |
+| **Dizajner** | [Sistemi i dizajnit](docs/dizajni/sistemi-i-dizajnit.md) |
+| **Zhvillues** | [Kërkesat](docs/produkti/kerkesat.md) dhe [arkitektura](docs/arkitektura/pamja-e-pergjithshme.md) |
+
+E gjithë përmbajtja është te **[docs](docs/README.md)**.
