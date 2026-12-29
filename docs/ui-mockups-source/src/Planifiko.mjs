@@ -22,8 +22,9 @@ const script=`${DATA}class Component extends DCLogic {
 state={date:"2027-05-15",guests:600,menu:0,form:0,stage:0,name:"",phone:"",err:false};
 renderVals(){const s=this.state,p=s.date.split("-").map(Number),dt=new Date(p[0],p[1]-1,p[2]),days=Math.round((dt-TODAY)/DAY),G=[0.3,0.18,0.1][s.menu],need=Math.round(s.guests*G*1.1);
 const pool=(s.date&&days>=0?HERD:[]).filter((c)=>!c.res&&c.st===0&&(c.s===2||c.s===s.form)).map((c)=>({...c,pw:Math.round(c.w+days*c.gain)})).filter((c)=>c.pw>=250&&c.pw<=470).sort((a,b)=>b.pw-a.pw);
-const pick=[];let got=0;for(const c of pool){if(got>=need)break;const left=need-got,fit=pool.filter((x)=>!pick.includes(x)&&x.pw*.4>=left);const t=fit.length?fit[fit.length-1]:c;if(pick.includes(t))continue;pick.push(t);got+=t.pw*.4;}
-const ok=got>=need&&pick.length>0,n=pick.length;
+let pick=[];const live=need/.4;
+for(let size=1;size<=pool.length&&!pick.length;size++){if(pool.slice(0,size).reduce((t,c)=>t+c.pw,0)<live)continue;let best=Infinity;const visit=(from,set,sum)=>{if(sum>=best)return;if(set.length===size){if(sum>=live){best=sum;pick=set;}return;}for(let i=from;i<=pool.length-(size-set.length);i++)visit(i+1,set.concat(pool[i]),sum+pool[i].pw);};visit(0,[],0);}
+const ok=pick.length>0,n=pick.length;
 const chip=(k,arr)=>arr.map((label,v)=>({label,on:s[k]===v,bg:s[k]===v?"#12402f":"#fff",fg:s[k]===v?"#fff":"#16211b",bd:s[k]===v?"#12402f":"#7d8b83",pick:()=>this.setState({[k]:v,stage:0})}));
 return {date:s.date,guests:s.guests,setDate:(e)=>this.setState({date:e.target.value,stage:0}),setG:(e)=>this.setState({guests:+e.target.value,stage:0}),
 menus:chip("menu",["[[Pjata kryesore|Main course|Piatto principale]]","[[Bashkë me mish tjetër|Alongside other meat|Con altre carni]]","[[Vetëm meze|Starters only|Solo antipasti]]"]),forms:chip("form",["[[I gjallë|Live|Vivo]]","[[Mish i porcionuar|Portioned meat|Carne porzionata]]"]),

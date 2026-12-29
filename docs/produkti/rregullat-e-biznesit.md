@@ -107,8 +107,9 @@ pesha e parashikuar = pesha e fundit + shtimi në ditë × ditët deri në event
 
 Pranohen vetëm vicat e lirë, të shëndetshëm, që shiten në mënyrën e kërkuar dhe që arrijnë peshën e pranueshme.
 
-> [!IMPORTANT]
-> **Maketi nuk zgjedh gjithmonë mirë.** Për 600 të ftuar sugjeron dy vica me 461 dhe 279 kg, pra rreth 296 kg mish kur duhen 198 kg. Kodi real duhet të krahasojë kombinimet dhe të zgjedhë atë me numrin më të vogël të vicave, pastaj me tepricën më të vogël. Me të njëjtën tufë shembull, kjo jep 286 dhe 279 kg, pra rreth 226 kg mish. Kodi i propozuar është te [Frontend](../inxhinieria/frontend.md#planifikuesi-si-funksion-i-pastër).
+Nga të gjitha kombinimet që mjaftojnë, zgjidhet ai me numrin më të vogël të vicave, pastaj ai me tepricën më të vogël. Për 600 të ftuar, me tufën shembull, [maketi](../dizajni/ekranet.md#për-sallat) sugjeron dy vica me 286 dhe 279 kg, pra rreth 226 kg mish për 198 kg të nevojshme. Një vic i vetëm nuk mjafton, sepse do të duhej të peshonte 495 kg.
+
+I njëjti algoritëm, si kod i lexueshëm, është te [Frontend](../inxhinieria/frontend.md#planifikuesi-si-funksion-i-pastër).
 
 ## Gjurmueshmëria dhe ligji
 
