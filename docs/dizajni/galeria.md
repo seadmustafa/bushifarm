@@ -1,6 +1,6 @@
 # Galeria e ekraneve
 
-Këto janë foto të [maketeve](ekranet.md), jo të fermës. Vicat janë të ilustruar, ndërsa të dhënat, sallat dhe datat janë shembuj.
+Këto janë foto të [maketeve](ekranet.md), jo të fermës. Fotot e vicave janë [foto falas nga Unsplash](fotot.md), ndërsa të dhënat, sallat dhe datat janë shembuj.
 
 **[Udhëzuesi i ekraneve](ekranet.md)** shpjegon vendimet prapa secilit ekran. Klikoni një foto për ta parë në madhësi të plotë.
 

@@ -21,11 +21,11 @@
 Platformë për një fermë që rrit vica në Shqipëri dhe i shet, të gjallë ose si mish, kryesisht te sallat e dasmave dhe bizneset e eventeve. Faqja është në shqip, anglisht dhe italisht.
 
 > [!NOTE]
-> **Gjendja:** planifikim dhe dizajn. Repo-ja ka dokumentacionin dhe maketet, ende jo kodin e aplikacionit. Të dhënat në foto janë shembuj.
+> **Gjendja:** planifikim dhe dizajn. Repo-ja ka dokumentacionin dhe maketet, ende jo kodin e aplikacionit. Të dhënat janë shembuj, ndërsa fotot e vicave janë [foto falas nga Unsplash](docs/dizajni/fotot.md), jo nga ferma.
 
-## Shikoje në punë
+## Pamja e produktit
 
-![Turne: kryefaqja, pasaporta, planifikuesi, kamera dhe paneli](docs/images/grafika/turne.gif)
+![Gjashtë ekrane: kryefaqja, pasaporta, kamera live, planifikuesi, rreth nesh dhe paneli i fermës](docs/images/grafika/ekranet.png)
 
 ## Si funksionon
 
@@ -58,7 +58,7 @@ Platformë për një fermë që rrit vica në Shqipëri dhe i shet, të gjallë 
 
 ![Pesë ekrane në telefon](docs/images/grafika/telefonat.png)
 
-[Udhëzuesi i ekraneve](docs/dizajni/ekranet.md) · [Galeria në tri gjuhë](docs/dizajni/galeria.md) · [Sistemi i dizajnit](docs/dizajni/sistemi-i-dizajnit.md)
+[Udhëzuesi i ekraneve](docs/dizajni/ekranet.md) · [Galeria në tri gjuhë](docs/dizajni/galeria.md) · [Sistemi i dizajnit](docs/dizajni/sistemi-i-dizajnit.md) · [Burimi i fotove](docs/dizajni/fotot.md)
 
 ## Arkitektura e rekomanduar
 

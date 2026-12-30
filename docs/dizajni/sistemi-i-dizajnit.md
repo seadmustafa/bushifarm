@@ -95,7 +95,7 @@ Titujt shkruhen si fjali të zakonshme, jo me shkronja të mëdha.
 
 ## Lëvizja
 
-Vicat e ilustruar lëvizin pak, me cikël 3 deri 5 sekonda. Lëvizja ndalet plotësisht kur përdoruesi ka zgjedhur "zvogëlo lëvizjen" në pajisje.
+Faqja nuk ka animacione dekorative. Fotot qëndrojnë të palëvizshme dhe e vetmja lëvizje është videoja e kamerës. Çdo kalim që shtohet më vonë fiket kur përdoruesi ka zgjedhur "zvogëlo lëvizjen" në pajisje.
 
 ## Aksesueshmëria
 
@@ -106,8 +106,16 @@ Vicat e ilustruar lëvizin pak, me cikël 3 deri 5 sekonda. Lëvizja ndalet plot
 - [ ] `lang` ndryshon sipas gjuhës së faqes
 - [ ] Teksti zmadhohet deri në 200% pa humbur përmbajtje
 
-## Fotot dhe ilustrimet
+## Fotot
 
-Ilustrimet mbajnë vendin derisa të ketë foto reale. Fotoja e vicit bëhet në lartësinë e syve, me kokën dhe matrikullin në qendër, me dritë dite dhe pa njerëz në sfond.
+![Tre vica në stallë me matrikuj në vesh](../images/foto/kryefaqja.jpg)
+
+- Përdoren vetëm foto reale, jo vizatime.
+- Matrikulli i verdhë vendoset mbi foto, poshtë majtas, që numri të lexohet gjithmonë.
+- Sfondi i fotos nuk mbulohet me tekst. Titulli qëndron pranë saj, mbi ngjyrë të plotë.
+- Çdo foto ka përshkrim me tekst në tri gjuhët.
+- Fotot e tanishme janë shembuj falas. [Burimi dhe licenca e secilës](fotot.md) mbahen të shënuara.
+
+Fotoja e vicit në fermë bëhet në lartësinë e syve, me kokën dhe matrikullin në qendër, me dritë dite dhe pa njerëz në sfond.
 
 **Vazhdo me:** [Udhëzuesi i ekraneve](ekranet.md)

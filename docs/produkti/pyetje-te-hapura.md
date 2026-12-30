@@ -21,7 +21,7 @@ Këto duhen sqaruar para lansimit. Kolona "Pa përgjigje" tregon çfarë do të 
 - [ ] Orari i vizitave
 - [ ] Historia e fermës, 5 deri 10 rreshta
 - [ ] Kush paraqitet te "Njerëzit", me lejen e tyre
-- [ ] Foto të fermës, stallës dhe kullotës
+- [ ] Foto të fermës, stallës dhe kullotës, në vend të [fotove shembull](../dizajni/fotot.md)
 - [ ] Një foto për çdo vic, nga i njëjti kënd
 - [ ] Lista e vicave: matrikulli, raca, gjinia, data e lindjes, pesha e fundit
 - [ ] Certifikatat që mund të publikohen

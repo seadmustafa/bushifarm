@@ -28,6 +28,7 @@ Gjithçka që duhet për të kuptuar, vendosur dhe ndërtuar platformën.
 | --- | --- |
 | [Sistemi i dizajnit](dizajni/sistemi-i-dizajnit.md) | Ngjyrat, tipografia, komponentët, kontrasti |
 | [Udhëzuesi i ekraneve](dizajni/ekranet.md) | Çdo ekran, me vendimet prapa tij |
+| [Burimi i fotove](dizajni/fotot.md) | Autori, lidhja dhe licenca e çdo fotoje |
 | [Galeria](dizajni/galeria.md) | Të gjitha fotot, në tri gjuhë dhe në telefon |
 | [Përmbajtja dhe gjuhët](dizajni/permbajtja-dhe-gjuhet.md) | Zëri, përkthimet, SEO |
 

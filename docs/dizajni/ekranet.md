@@ -1,8 +1,8 @@
 # Udhëzuesi i ekraneve
 
-> **Statusi:** maketet v1, 22 dhjetor 2026. Vicat, sallat, datat dhe peshat janë shembuj. Formularët nuk dërgojnë asgjë.
+> **Statusi:** maketet v2, me foto reale, 30 dhjetor 2026. Vicat, sallat, datat dhe peshat janë shembuj. Formularët nuk dërgojnë asgjë.
 
-![Turne nëpër makete](../images/grafika/turne.gif)
+![Gjashtë ekrane: kryefaqja, pasaporta, kamera live, planifikuesi, rreth nesh dhe paneli i fermës](../images/grafika/ekranet.png)
 
 **[Hap maketet e klikueshme](https://claude.ai/artifact/ThffoDFH7Xu4WxrZS8WxP9)** (kërkon qasje) · **[Galeria e plotë në tri gjuhë](galeria.md)**
 
@@ -95,7 +95,7 @@ Menuja zë tri rreshta në telefon. Në aplikacionin real rekomandohet një meny
 
 - Etiketat e verdha hapin kartelën anash, pa e ndërprerë pamjen.
 - Orari shkruhet qartë, që pamja e fikur natën të mos duket si defekt.
-- Pamja është e ilustruar. Njohja automatike e matrikullit në video është pjesë e etapës M4.
+- Pamja është foto shembull dhe zëvendësohet nga videoja e kamerës. Njohja automatike e matrikullit në video është pjesë e etapës M4.
 
 | Kamera e stallës |
 | --- |
@@ -127,7 +127,7 @@ Menuja zë tri rreshta në telefon. Në aplikacionin real rekomandohet një meny
 <td width="26%" valign="top"><a href="../images/telefon/rreth-nesh.png"><img src="../images/telefon/rreth-nesh.png" alt="Rreth nesh, telefon"></a></td>
 </tr></table>
 
-- Kornizat me ngjyrë presin fotot reale. Mungojnë edhe historia dhe emrat.
+- Fotot e kullotës janë [shembuj](fotot.md). Kornizat me ngjyrë te "Njerëzit" presin fotot e njerëzve të fermës, sepse nuk vendosim fytyra të huaja si ekipin tuaj. Mungojnë edhe historia dhe emrat.
 
 ## Kontakt
 
